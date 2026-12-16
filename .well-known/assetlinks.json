@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "org.ampb.polyglot",
+        "sha256_cert_fingerprints": ["70:4C:FD:39:1A:34:8D:D1:01:21:F2:3D:60:C0:FF:68:EF:02:35:E1:34:6E:A0:7E:7F:D3:C9:CF:1C:9A:C2:1C"]
+      }
+    }]
